@@ -1,0 +1,2 @@
+# newlocal
+A basic repository
